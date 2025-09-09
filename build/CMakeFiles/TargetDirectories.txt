@@ -1,0 +1,3 @@
+/home/orangepi/gtk3_rtsp_viewer/build/CMakeFiles/gtk3_rtsp_viewer.dir
+/home/orangepi/gtk3_rtsp_viewer/build/CMakeFiles/edit_cache.dir
+/home/orangepi/gtk3_rtsp_viewer/build/CMakeFiles/rebuild_cache.dir

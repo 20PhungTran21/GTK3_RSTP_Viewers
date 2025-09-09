@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk+" version="3.20"/>
+  <object class="GtkWindow" id="main_window">
+    <property name="default-width">800</property>
+    <property name="default-height">600</property>
+    <child>
+      <object class="GtkBox" id="main_box">
+        <property name="orientation">vertical</property>
+        <property name="spacing">6</property>
+        <child>
+          <object class="GtkBox" id="control_box">
+            <property name="orientation">horizontal</property>
+            <property name="spacing">6</property>
+            <child>
+              <object class="GtkEntry" id="url_entry">
+                <property name="placeholder-text">Enter RTSP URL...</property>
+              </object>
+            </child>
+            <child>
+              <object class="GtkButton" id="play_button">
+                <property name="label">Play</property>
+              </object>
+            </child>
+            <child>
+              <object class="GtkButton" id="stop_button">
+                <property name="label">Stop</property>
+              </object>
+            </child>
+          </object>
+        </child>
+        <child>
+          <!-- Container để nhúng widget video -->
+          <object class="GtkBox" id="video_box">
+            <property name="orientation">vertical</property>
+          </object>
+        </child>
+      </object>
+    </child>
+  </object>
+</interface>
